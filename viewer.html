@@ -10,20 +10,17 @@
   #header { height: 50px; background: #1a1a1a; display: flex; align-items: center; padding: 0 20px; border-bottom: 1px solid #444; }
   #header h1 { font-size: 16px; margin: 0; font-weight: 500; }
   #viewer { width: 100%; height: calc(100vh - 110px); display: flex; align-items: center; justify-content: center; overflow: auto; background: #2b2b2b; }
-  #viewer img { max-width: 100%; max-height: 100%; object-fit: contain; cursor: zoom-in; }
-  #viewer img.zoomed { cursor: zoom-out; }
+  #viewer img { max-width: 100%; max-height: 100%; object-fit: contain; }
   #nav { height: 60px; background: #1a1a1a; display: flex; align-items: center; justify-content: center; gap: 16px; border-top: 1px solid #444; }
   button { padding: 10px 20px; background: #3a86ff; color: #fff; border: none; border-radius: 6px; cursor: pointer; font-size: 14px; }
   button:hover { background: #2667cc; }
   button:disabled { background: #555; cursor: not-allowed; }
   #info { font-size: 14px; color: #ccc; min-width: 140px; text-align: center; }
-  #hint { position: absolute; bottom: 70px; right: 20px; font-size: 12px; color: #888; background: rgba(0,0,0,0.5); padding: 6px 10px; border-radius: 4px; }
 </style>
 </head>
 <body>
   <div id="header"><h1>ГАРФ, фонд 5325, опись 9</h1></div>
   <div id="viewer"><img id="currentImage" src="" alt="Документ"></div>
-  <div id="hint">Колёсико — масштаб, ← → — листы</div>
   <div id="nav">
     <button id="prevBtn" onclick="prev()">← Предыдущий</button>
     <span id="info">Лист 1 из 6</span>
@@ -31,42 +28,35 @@
   </div>
 
   <script>
-    // Полные URL через jsDelivr CDN с URL-кодированными именами файлов
-    var images = [
-      { label: "Лист 1", url: "https://cdn.jsdelivr.net/gh/gangsta2281488/kosti2@main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_25.jpeg" },
-      { label: "Лист 2", url: "https://cdn.jsdelivr.net/gh/gangsta2281488/kosti2@main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_26.jpeg" },
-      { label: "Лист 3", url: "https://cdn.jsdelivr.net/gh/gangsta2281488/kosti2@main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_28.jpeg" },
-      { label: "Лист 4", url: "https://cdn.jsdelivr.net/gh/gangsta2281488/kosti2@main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_29.jpeg" },
-      { label: "Лист 5", url: "https://cdn.jsdelivr.net/gh/gangsta2281488/kosti2@main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_30.jpeg" },
-      { label: "Лист 6", url: "https://cdn.jsdelivr.net/gh/gangsta2281488/kosti2@main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_30_27.jpeg" }
+    // Кириллические имена файлов - JavaScript сам их правильно закодирует
+    var imageNames = [
+      "ГАРФ_5325_9_223_30_25.jpeg",
+      "ГАРФ_5325_9_223_30_26.jpeg",
+      "ГАРФ_5325_9_223_30_28.jpeg",
+      "ГАРФ_5325_9_223_30_29.jpeg",
+      "ГАРФ_5325_9_223_30_30.jpeg",
+      "ГАРФ_5325_9_30_27.jpeg"
     ];
 
+    var labels = ["Лист 1", "Лист 2", "Лист 3", "Лист 4", "Лист 5", "Лист 6"];
     var current = 0;
-    var zoom = 1;
     var img = document.getElementById('currentImage');
+
+    function getImageUrl(name) {
+      // encodeURI правильно кодирует кириллицу для URL
+      return encodeURI(name);
+    }
 
     function show(i) {
       current = i;
-      img.src = images[i].url;
-      zoom = 1;
-      img.style.transform = 'scale(1)';
-      img.classList.remove('zoomed');
-      document.getElementById('info').textContent = images[i].label + ' из ' + images.length;
+      img.src = getImageUrl(imageNames[i]);
+      document.getElementById('info').textContent = labels[i] + ' из ' + imageNames.length;
       document.getElementById('prevBtn').disabled = (i === 0);
-      document.getElementById('nextBtn').disabled = (i === images.length - 1);
+      document.getElementById('nextBtn').disabled = (i === imageNames.length - 1);
     }
 
-    function next() { if (current < images.length - 1) show(current + 1); }
+    function next() { if (current < imageNames.length - 1) show(current + 1); }
     function prev() { if (current > 0) show(current - 1); }
-
-    document.getElementById('viewer').addEventListener('wheel', function(e) {
-      e.preventDefault();
-      zoom += e.deltaY > 0 ? -0.1 : 0.1;
-      zoom = Math.max(0.5, Math.min(5, zoom));
-      img.style.transform = 'scale(' + zoom + ')';
-      if (zoom > 1) img.classList.add('zoomed');
-      else img.classList.remove('zoomed');
-    });
 
     document.addEventListener('keydown', function(e) {
       if (e.key === 'ArrowRight') next();
@@ -74,7 +64,11 @@
     });
 
     img.onerror = function() {
-      document.getElementById('info').textContent = 'Ошибка: ' + images[current].url;
+      document.getElementById('info').textContent = 'Ошибка: файл не найден';
+    };
+
+    img.onload = function() {
+      document.getElementById('info').textContent = labels[current] + ' из ' + imageNames.length;
     };
 
     show(0);
