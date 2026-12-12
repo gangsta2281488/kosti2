@@ -1,55 +1,193 @@
 {
-  "title": "ГАРФ, фонд 5325, опись 9",
-  "description": "Архивные документы — 6 листов",
-  "totalSize": "16.26 МБ",
-  "images": [
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://gangsta2281488.github.io/kosti2/manifest.json",
+  "type": "Manifest",
+  "label": {
+    "ru": ["ГАРФ, фонд 5325, опись 9"]
+  },
+  "summary": {
+    "ru": ["Архивные документы — 6 листов"]
+  },
+  "items": [
     {
-      "id": 1,
-      "label": "Лист 1",
-      "filename": "image1.jpg",
-      "size": "2.58 МБ",
+      "id": "https://gangsta2281488.github.io/kosti2/canvas/1",
+      "type": "Canvas",
+      "label": {
+        "ru": ["Лист 1"]
+      },
       "width": 2000,
-      "height": 3000
+      "height": 3000,
+      "items": [
+        {
+          "id": "https://gangsta2281488.github.io/kosti2/canvas/1/annotation-page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://gangsta2281488.github.io/kosti2/canvas/1/annotation/1",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://gangsta2281488.github.io/kosti2/image1.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 2000,
+                "height": 3000
+              },
+              "target": "https://gangsta2281488.github.io/kosti2/canvas/1"
+            }
+          ]
+        }
+      ]
     },
     {
-      "id": 2,
-      "label": "Лист 2",
-      "filename": "image2.jpg",
-      "size": "2.77 МБ",
+      "id": "https://gangsta2281488.github.io/kosti2/canvas/2",
+      "type": "Canvas",
+      "label": {
+        "ru": ["Лист 2"]
+      },
       "width": 2000,
-      "height": 3000
+      "height": 3000,
+      "items": [
+        {
+          "id": "https://gangsta2281488.github.io/kosti2/canvas/2/annotation-page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://gangsta2281488.github.io/kosti2/canvas/2/annotation/2",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://gangsta2281488.github.io/kosti2/image2.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 2000,
+                "height": 3000
+              },
+              "target": "https://gangsta2281488.github.io/kosti2/canvas/2"
+            }
+          ]
+        }
+      ]
     },
     {
-      "id": 3,
-      "label": "Лист 3",
-      "filename": "image3.jpg",
-      "size": "2.84 МБ",
+      "id": "https://gangsta2281488.github.io/kosti2/canvas/3",
+      "type": "Canvas",
+      "label": {
+        "ru": ["Лист 3"]
+      },
       "width": 2000,
-      "height": 3000
+      "height": 3000,
+      "items": [
+        {
+          "id": "https://gangsta2281488.github.io/kosti2/canvas/3/annotation-page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://gangsta2281488.github.io/kosti2/canvas/3/annotation/3",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://gangsta2281488.github.io/kosti2/image3.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 2000,
+                "height": 3000
+              },
+              "target": "https://gangsta2281488.github.io/kosti2/canvas/3"
+            }
+          ]
+        }
+      ]
     },
     {
-      "id": 4,
-      "label": "Лист 4",
-      "filename": "image4.jpg",
-      "size": "2.80 МБ",
+      "id": "https://gangsta2281488.github.io/kosti2/canvas/4",
+      "type": "Canvas",
+      "label": {
+        "ru": ["Лист 4"]
+      },
       "width": 2000,
-      "height": 3000
+      "height": 3000,
+      "items": [
+        {
+          "id": "https://gangsta2281488.github.io/kosti2/canvas/4/annotation-page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://gangsta2281488.github.io/kosti2/canvas/4/annotation/4",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://gangsta2281488.github.io/kosti2/image4.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 2000,
+                "height": 3000
+              },
+              "target": "https://gangsta2281488.github.io/kosti2/canvas/4"
+            }
+          ]
+        }
+      ]
     },
     {
-      "id": 5,
-      "label": "Лист 5",
-      "filename": "image5.jpg",
-      "size": "2.18 МБ",
+      "id": "https://gangsta2281488.github.io/kosti2/canvas/5",
+      "type": "Canvas",
+      "label": {
+        "ru": ["Лист 5"]
+      },
       "width": 2000,
-      "height": 3000
+      "height": 3000,
+      "items": [
+        {
+          "id": "https://gangsta2281488.github.io/kosti2/canvas/5/annotation-page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://gangsta2281488.github.io/kosti2/canvas/5/annotation/5",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://gangsta2281488.github.io/kosti2/image5.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 2000,
+                "height": 3000
+              },
+              "target": "https://gangsta2281488.github.io/kosti2/canvas/5"
+            }
+          ]
+        }
+      ]
     },
     {
-      "id": 6,
-      "label": "Лист 6",
-      "filename": "image6.jpg",
-      "size": "3.09 МБ",
+      "id": "https://gangsta2281488.github.io/kosti2/canvas/6",
+      "type": "Canvas",
+      "label": {
+        "ru": ["Лист 6"]
+      },
       "width": 2000,
-      "height": 3000
+      "height": 3000,
+      "items": [
+        {
+          "id": "https://gangsta2281488.github.io/kosti2/canvas/6/annotation-page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://gangsta2281488.github.io/kosti2/canvas/6/annotation/6",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://gangsta2281488.github.io/kosti2/image6.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 2000,
+                "height": 3000
+              },
+              "target": "https://gangsta2281488.github.io/kosti2/canvas/6"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
