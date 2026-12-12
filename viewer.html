@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мой IIIF Просмотрщик</title>
+  <!-- Подключаем стили Mirador -->
+  <link rel="stylesheet" href="https://unpkg.com/mirador@3.4.1/dist/mirador.min.css">
+  <style>
+    body, html { margin: 0; padding: 0; height: 100%; }
+    #mirador { width: 100%; height: 100vh; }
+  </style>
+</head>
+<body>
+  <!-- Контейнер для Mirador -->
+  <div id="mirador"></div>
+
+  <!-- Подключаем скрипт Mirador -->
+  <script src="https://unpkg.com/mirador@3.4.1/dist/mirador.min.js"></script>
+  
+  <!-- Инициализируем Mirador с правильными настройками CORS -->
+  <script>
+    var miradorInstance = Mirador.viewer({
+      id: 'mirador',
+      windows: [
+        {
+          // Ссылка на ваш проверенный манифест
+          manifestId: 'https://raw.githubusercontent.com/gangsta2281488/kosti2/main/manifest.json'
+        }
+      ],
+      // !!! ВОТ ЭТА НАСТРОЙКА РЕШАЕТ ПРОБЛЕМУ !!!
+      osdConfig: {
+        crossOriginPolicy: 'anonymous'
+      }
+    });
+  </script>
+</body>
+</html>
