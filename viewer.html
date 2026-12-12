@@ -31,13 +31,14 @@
   </div>
 
   <script>
+    // Используем URL-кодированные имена файлов (кириллица → %D0%93%D0%90%D0%A0%D0%A4...)
     var images = [
-      { label: "Лист 1", url: "image1.jpeg" },
-      { label: "Лист 2", url: "image2.jpeg" },
-      { label: "Лист 3", url: "image3.jpeg" },
-      { label: "Лист 4", url: "image4.jpeg" },
-      { label: "Лист 5", url: "image5.jpeg" },
-      { label: "Лист 6", url: "image6.jpeg" }
+      { label: "Лист 1", url: "%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_25.jpeg" },
+      { label: "Лист 2", url: "%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_26.jpeg" },
+      { label: "Лист 3", url: "%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_28.jpeg" },
+      { label: "Лист 4", url: "%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_29.jpeg" },
+      { label: "Лист 5", url: "%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_30.jpeg" },
+      { label: "Лист 6", url: "%D0%93%D0%90%D0%A0%D0%A4_5325_9_30_27.jpeg" }
     ];
 
     var current = 0;
@@ -60,7 +61,6 @@
     function next() { if (current < images.length - 1) show(current + 1); }
     function prev() { if (current > 0) show(current - 1); }
 
-    // Зум колёсиком
     document.getElementById('viewer').addEventListener('wheel', function(e) {
       e.preventDefault();
       zoom += e.deltaY > 0 ? -0.1 : 0.1;
@@ -73,7 +73,6 @@
       }
     });
 
-    // Перетаскивание при зуме
     img.addEventListener('mousedown', function(e) {
       if (zoom > 1) {
         isDragging = true;
@@ -101,13 +100,11 @@
       document.getElementById('viewer').scrollTop = scrollTop - walkY;
     });
 
-    // Клавиатура
     document.addEventListener('keydown', function(e) {
       if (e.key === 'ArrowRight') next();
       if (e.key === 'ArrowLeft') prev();
     });
 
-    // Обработка ошибок загрузки
     img.onerror = function() {
       document.getElementById('info').textContent = 'Ошибка загрузки: ' + images[current].url;
     };
