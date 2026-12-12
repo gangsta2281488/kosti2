@@ -1,4 +1,4 @@
-{
+{Access-Control-Allow-Origin 
   "@context": "http://iiif.io/api/presentation/3/context.json",
   "id": "https://example.org/iiif/manifest/kosti2_images",
   "type": "Manifest",
