@@ -11,40 +11,12 @@
   },
   "metadata": [
     {
-      "label": {
-        "ru": [
-          "Сведения о документе"
-        ]
-      },
-      "value": {
-        "ru": [
-          "6 изображений"
-        ]
-      }
+      "label": { "ru": ["Сведения о документе"] },
+      "value": { "ru": ["6 изображений"] }
     },
     {
-      "label": {
-        "ru": [
-          "Количество страниц или листов"
-        ]
-      },
-      "value": {
-        "none": [
-          "6"
-        ]
-      }
-    },
-    {
-      "label": {
-        "ru": [
-          "Технические параметры представления документа"
-        ]
-      },
-      "value": {
-        "ru": [
-          "16.26 мб"
-        ]
-      }
+      "label": { "ru": ["Количество страниц или листов"] },
+      "value": { "none": ["6"] }
     }
   ],
   "items": [
@@ -53,25 +25,7 @@
       "type": "Canvas",
       "height": 3000,
       "width": 2000,
-      "label": {
-        "ru": [
-          "Лист 1"
-        ]
-      },
-      "metadata": [
-        {
-          "label": {
-            "ru": [
-              "Размер файла"
-            ]
-          },
-          "value": {
-            "ru": [
-              "2.58 MB"
-            ]
-          }
-        }
-      ],
+      "label": { "ru": ["Лист 1"] },
       "items": [
         {
           "id": "https://raw.githubusercontent.com/gangsta2281488/kosti2/main/canvas/1/annotation-page",
@@ -82,7 +36,7 @@
               "type": "Annotation",
               "motivation": "painting",
               "body": {
-                "id": "https://raw.githubusercontent.com/gangsta2281488/kosti2/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_25.jpeg",
+                "id": "https://cdn.jsdelivr.net/gh/gangsta2281488/kosti2@main/image1.jpeg",
                 "type": "Image",
                 "format": "image/jpeg",
                 "height": 3000,
@@ -99,25 +53,7 @@
       "type": "Canvas",
       "height": 3000,
       "width": 2000,
-      "label": {
-        "ru": [
-          "Лист 2"
-        ]
-      },
-      "metadata": [
-        {
-          "label": {
-            "ru": [
-              "Размер файла"
-            ]
-          },
-          "value": {
-            "ru": [
-              "2.77 MB"
-            ]
-          }
-        }
-      ],
+      "label": { "ru": ["Лист 2"] },
       "items": [
         {
           "id": "https://raw.githubusercontent.com/gangsta2281488/kosti2/main/canvas/2/annotation-page",
@@ -128,7 +64,7 @@
               "type": "Annotation",
               "motivation": "painting",
               "body": {
-                "id": "https://raw.githubusercontent.com/gangsta2281488/kosti2/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_26.jpeg",
+                "id": "https://cdn.jsdelivr.net/gh/gangsta2281488/kosti2@main/image2.jpeg",
                 "type": "Image",
                 "format": "image/jpeg",
                 "height": 3000,
@@ -145,25 +81,7 @@
       "type": "Canvas",
       "height": 3000,
       "width": 2000,
-      "label": {
-        "ru": [
-          "Лист 3"
-        ]
-      },
-      "metadata": [
-        {
-          "label": {
-            "ru": [
-              "Размер файла"
-            ]
-          },
-          "value": {
-            "ru": [
-              "2.84 MB"
-            ]
-          }
-        }
-      ],
+      "label": { "ru": ["Лист 3"] },
       "items": [
         {
           "id": "https://raw.githubusercontent.com/gangsta2281488/kosti2/main/canvas/3/annotation-page",
@@ -174,7 +92,7 @@
               "type": "Annotation",
               "motivation": "painting",
               "body": {
-                "id": "https://raw.githubusercontent.com/gangsta2281488/kosti2/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_28.jpeg",
+                "id": "https://cdn.jsdelivr.net/gh/gangsta2281488/kosti2@main/image3.jpeg",
                 "type": "Image",
                 "format": "image/jpeg",
                 "height": 3000,
@@ -191,25 +109,7 @@
       "type": "Canvas",
       "height": 3000,
       "width": 2000,
-      "label": {
-        "ru": [
-          "Лист 4"
-        ]
-      },
-      "metadata": [
-        {
-          "label": {
-            "ru": [
-              "Размер файла"
-            ]
-          },
-          "value": {
-            "ru": [
-              "2.8 MB"
-            ]
-          }
-        }
-      ],
+      "label": { "ru": ["Лист 4"] },
       "items": [
         {
           "id": "https://raw.githubusercontent.com/gangsta2281488/kosti2/main/canvas/4/annotation-page",
@@ -220,7 +120,7 @@
               "type": "Annotation",
               "motivation": "painting",
               "body": {
-                "id": "https://raw.githubusercontent.com/gangsta2281488/kosti2/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_29.jpeg",
+                "id": "https://cdn.jsdelivr.net/gh/gangsta2281488/kosti2@main/image4.jpeg",
                 "type": "Image",
                 "format": "image/jpeg",
                 "height": 3000,
@@ -237,25 +137,7 @@
       "type": "Canvas",
       "height": 3000,
       "width": 2000,
-      "label": {
-        "ru": [
-          "Лист 5"
-        ]
-      },
-      "metadata": [
-        {
-          "label": {
-            "ru": [
-              "Размер файла"
-            ]
-          },
-          "value": {
-            "ru": [
-              "2.18 MB"
-            ]
-          }
-        }
-      ],
+      "label": { "ru": ["Лист 5"] },
       "items": [
         {
           "id": "https://raw.githubusercontent.com/gangsta2281488/kosti2/main/canvas/5/annotation-page",
@@ -266,7 +148,7 @@
               "type": "Annotation",
               "motivation": "painting",
               "body": {
-                "id": "https://raw.githubusercontent.com/gangsta2281488/kosti2/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_30.jpeg",
+                "id": "https://cdn.jsdelivr.net/gh/gangsta2281488/kosti2@main/image5.jpeg",
                 "type": "Image",
                 "format": "image/jpeg",
                 "height": 3000,
@@ -283,25 +165,7 @@
       "type": "Canvas",
       "height": 3000,
       "width": 2000,
-      "label": {
-        "ru": [
-          "Лист 6"
-        ]
-      },
-      "metadata": [
-        {
-          "label": {
-            "ru": [
-              "Размер файла"
-            ]
-          },
-          "value": {
-            "ru": [
-              "3.09 MB"
-            ]
-          }
-        }
-      ],
+      "label": { "ru": ["Лист 6"] },
       "items": [
         {
           "id": "https://raw.githubusercontent.com/gangsta2281488/kosti2/main/canvas/6/annotation-page",
@@ -312,7 +176,7 @@
               "type": "Annotation",
               "motivation": "painting",
               "body": {
-                "id": "https://raw.githubusercontent.com/gangsta2281488/kosti2/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_30_27.jpeg",
+                "id": "https://cdn.jsdelivr.net/gh/gangsta2281488/kosti2@main/image6.jpeg",
                 "type": "Image",
                 "format": "image/jpeg",
                 "height": 3000,
